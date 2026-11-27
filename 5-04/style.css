@@ -11,3 +11,15 @@ body {
   justify-content: center;
   overflow: hidden;
 }
+
+@keyframes vars {
+  0% 100% {
+    font-variation-settings: "CASL" 1, "CRSV" 1, "wght" 300, 'slnt' 0;
+  }
+  25% {
+    font-variation-settings: "CASL" 0, "CRSV" 0, "wght" 600, 'slnt' -10;
+  }
+  75% {
+    font-variation-settings: "CASL" 0, "CRSV" 0, "wght" 300, 'slnt' -10;
+  }
+}
