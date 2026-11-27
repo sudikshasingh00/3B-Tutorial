@@ -11,7 +11,10 @@ h1 {
   margin: 0 auto; 
   letter-spacing: .15em; 
 }
-
+ h1 {
+  animation: typing 3s steps(14),
+  blinking 0.5s steps(1) infinite
+ }
 
 @keyframes blinking {
   0%, 100% {
