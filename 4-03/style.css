@@ -1,7 +1,12 @@
 #heartfill {
+  transform-origin: 50% 50% ;
+  transform-box: fill-box;
+  animation: beat .8s linear,
+  fade 0.25s reverse both;
 }
 
 #outline {
+  animation: fade .25s .4s linear both;
  
 } 
 
